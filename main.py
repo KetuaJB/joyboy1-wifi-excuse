@@ -7,8 +7,8 @@ Writes the router's excuse, in the router's own voice, to
 import os
 
 LINE = (
-    "I'm not broken, I'm on strike: you hid me behind a fish tank, "
-    "connected 40 devices, and only touch me to unplug me."
+    "I'm not broken, I'm on strike — my green light resigned after you hid "
+    "me behind a fish tank, fed me 40 devices, and only touched me to pull my plug."
 )
 
 
