@@ -14,7 +14,7 @@ python3 main.py
 
 ## About this entry
 
-The router is not broken; it is on strike, and it has receipts: a fish tank for a home, forty devices for a workload, and an owner whose only maintenance ritual is pulling the plug. The excuse is told in the router's own voice, with the concrete details doing the complaining.
+The router is not broken; it is on strike, and its green light has resigned. The grievances are concrete: a fish tank for a home, forty devices for a workload, and an owner whose only maintenance ritual is pulling the plug. The excuse is told in the router's own voice, with the details doing the complaining.
 
 ---
 
